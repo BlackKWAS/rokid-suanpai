@@ -1,0 +1,14 @@
+{
+  "agentName": "算牌",
+  "pages": [
+    "pages/lookup/index"
+  ],
+  "permissions": [
+    "RECORD_AUDIO",
+    "SPEECH_RECOGNITION"
+  ],
+  "window": {
+    "navigationBarTitleText": "算牌"
+  },
+  "engine": ">=0.17.0"
+}
